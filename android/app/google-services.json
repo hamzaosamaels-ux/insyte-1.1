@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "285112012365",
+    "project_id": "insyte-gtefc8",
+    "storage_bucket": "insyte-gtefc8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:285112012365:android:c43112e0a376fea1a51604",
+        "android_client_info": {
+          "package_name": "com.mycompany.insyte"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaw7G7caC9bp0hsimcUEpoAnJiY1LBGvM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
